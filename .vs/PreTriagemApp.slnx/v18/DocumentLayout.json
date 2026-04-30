@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\requests\\triagemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\requests\\triagemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\result.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\result.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\services\\localservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\services\\localservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\services\\triagemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\services\\triagemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\services\\interfaces\\ilocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\services\\interfaces\\ilocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\services\\interfaces\\itriagemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\services\\interfaces\\itriagemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\enums\\topictype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\enums\\topictype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\enums\\urgencylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\enums\\urgencylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\entities\\unidadesaude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\entities\\unidadesaude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\responses\\triagemresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\responses\\triagemresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\wwwroot\\css\\responsive.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\wwwroot\\css\\responsive.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\wwwroot\\css\\components.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\wwwroot\\css\\components.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\shared\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\shared\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\pages\\shared\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\pages\\shared\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\helpers\\triagemrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\helpers\\triagemrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\viewmodels\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\viewmodels\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|c:\\users\\anton\\source\\repos\\pretriagemapp\\pretriagemapp\\models\\viewmodels\\indexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B61A1AC8-C0C2-4947-AEDA-B651F0279D84}|PreTriagemApp\\PreTriagemApp.csproj|solutionrelative:pretriagemapp\\models\\viewmodels\\indexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Program.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Program.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Program.cs",
+              "RelativeToolTip": "PreTriagemApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T19:07:41.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T19:07:30.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwFIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T19:06:26.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T19:06:10.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UrgencyLevel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Enums\\UrgencyLevel.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\Enums\\UrgencyLevel.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Enums\\UrgencyLevel.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\Enums\\UrgencyLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:45:35.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TopicType.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Enums\\TopicType.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\Enums\\TopicType.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Enums\\TopicType.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\Enums\\TopicType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:45:45.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITriagemService.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\Interfaces\\ITriagemService.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Services\\Interfaces\\ITriagemService.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\Interfaces\\ITriagemService.cs",
+              "RelativeToolTip": "PreTriagemApp\\Services\\Interfaces\\ITriagemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:46:32.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ILocalService.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\Interfaces\\ILocalService.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Services\\Interfaces\\ILocalService.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\Interfaces\\ILocalService.cs",
+              "RelativeToolTip": "PreTriagemApp\\Services\\Interfaces\\ILocalService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:46:54.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TriagemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Requests\\TriagemRequest.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\Requests\\TriagemRequest.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Requests\\TriagemRequest.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\Requests\\TriagemRequest.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA1wC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:28:33.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UnidadeSaude.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Entities\\UnidadeSaude.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\Entities\\UnidadeSaude.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Entities\\UnidadeSaude.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\Entities\\UnidadeSaude.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:45:12.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Result.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Result.cshtml.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Result.cshtml.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Result.cshtml.cs",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Result.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:58:43.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Result.cshtml",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Result.cshtml",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Result.cshtml",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T18:55:23.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TriagemResult.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Responses\\TriagemResult.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\Responses\\TriagemResult.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\Responses\\TriagemResult.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\Responses\\TriagemResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:44:07.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TriagemService.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\TriagemService.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Services\\TriagemService.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\TriagemService.cs",
+              "RelativeToolTip": "PreTriagemApp\\Services\\TriagemService.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAwwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:29:29.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LocalService.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\LocalService.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Services\\LocalService.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Services\\LocalService.cs",
+              "RelativeToolTip": "PreTriagemApp\\Services\\LocalService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:29:43.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "responsive.css",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\wwwroot\\css\\responsive.css",
+              "RelativeDocumentMoniker": "PreTriagemApp\\wwwroot\\css\\responsive.css",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\wwwroot\\css\\responsive.css",
+              "RelativeToolTip": "PreTriagemApp\\wwwroot\\css\\responsive.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-03T19:00:19.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "components.css",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\wwwroot\\css\\components.css",
+              "RelativeDocumentMoniker": "PreTriagemApp\\wwwroot\\css\\components.css",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\wwwroot\\css\\components.css",
+              "RelativeToolTip": "PreTriagemApp\\wwwroot\\css\\components.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-03T18:59:51.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Shared\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_ViewStart.cshtml",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Shared\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T18:51:28.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Pages\\Shared\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Pages\\Shared\\_ViewImports.cshtml",
+              "RelativeToolTip": "PreTriagemApp\\Pages\\Shared\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T18:51:10.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TriagemRules.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Helpers\\TriagemRules.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Helpers\\TriagemRules.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Helpers\\TriagemRules.cs",
+              "RelativeToolTip": "PreTriagemApp\\Helpers\\TriagemRules.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:48:06.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ResultViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\ViewModels\\ResultViewModel.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\ViewModels\\ResultViewModel.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\ViewModels\\ResultViewModel.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\ViewModels\\ResultViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:44:54.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\ViewModels\\IndexViewModel.cs",
+              "RelativeDocumentMoniker": "PreTriagemApp\\Models\\ViewModels\\IndexViewModel.cs",
+              "ToolTip": "C:\\Users\\anton\\source\\repos\\PreTriagemApp\\PreTriagemApp\\Models\\ViewModels\\IndexViewModel.cs",
+              "RelativeToolTip": "PreTriagemApp\\Models\\ViewModels\\IndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:44:43.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

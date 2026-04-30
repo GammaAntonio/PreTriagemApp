@@ -1,0 +1,72 @@
+﻿@page
+@model PreTriagemApp.Pages.ResultModel
+@{
+    ViewData["Title"] = "Resultado da Triagem";
+}
+
+@{
+    string urgencyClass = Model.Urgency == "ALTA"
+        ? "badge-high"
+        : Model.Urgency == "MODERADA"
+            ? "badge-medium"
+            : "badge-low";
+}
+
+<div class="app-shell">
+    <section class="result-card">
+
+        <span class="result-badge @urgencyClass">
+            Urgência: @Model.Urgency
+        </span>
+
+        <h1 class="result-title">Resultado da orientação</h1>
+
+        <p class="result-text">
+            <strong>Especialidade sugerida:</strong> @Model.Specialty
+        </p>
+
+        <p class="result-text">
+            @Model.Hint
+        </p>
+
+        @if (!string.IsNullOrWhiteSpace(Model.ClinicSuggestion))
+        {
+            <div class="alert-soft" style="margin-top:18px;">
+                <strong>Clínica/local sugerido em Lins:</strong><br />
+                @Model.ClinicSuggestion
+            </div>
+        }
+
+        <hr style="margin:24px 0;" />
+
+        <h3>Orientações específicas</h3>
+
+        <ul class="result-list">
+            @foreach (var item in Model.SpecificTips)
+            {
+                <li>@item</li>
+            }
+        </ul>
+
+        @if (Model.WhenToSeekCare != null && Model.WhenToSeekCare.Any())
+        {
+            <h3 style="margin-top:24px;">Quando procurar ajuda</h3>
+
+            <ul class="result-list">
+                @foreach (var item in Model.WhenToSeekCare)
+                {
+                    <li>@item</li>
+                }
+            </ul>
+        }
+
+        <div class="submit-wrap" style="margin-top:24px;">
+            <a asp-page="/Index"
+                   class="btn-medical"
+                   style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;">
+                Refazer triagem
+            </a>
+        </div>
+
+    </section>
+</div>

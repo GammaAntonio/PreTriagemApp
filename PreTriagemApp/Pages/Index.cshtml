@@ -1,0 +1,377 @@
+﻿@page
+@model PreTriagemApp.Pages.IndexModel
+@{
+    ViewData["Title"] = "Pré-Triagem Médica";
+}
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+<div class="app-shell">
+
+    <section class="hero-card">
+        <div class="hero-grid">
+            <div class="hero-center">
+                <img src="/images/logoofc.png.png"
+                     class="hero-title-logo"
+                     alt="Pré-Triagem Médica">
+
+                <div class="hero-badges">
+                    <span class="hero-badge"><span class="hero-badge-icon">+</span> Saúde</span>
+                    <span class="hero-badge"><span class="hero-badge-icon">✓</span> Triagem</span>
+                    <span class="hero-badge"><span class="hero-badge-icon">i</span> Informativo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-card">
+        <h2 class="section-title">Formulário de triagem</h2>
+        <p class="section-subtitle">
+            Preencha seus dados básicos, selecione sua localização e marque os sintomas.
+        </p>
+
+        <form method="post">
+
+            <div class="form-grid">
+
+                <div class="form-block">
+                    <h3>Dados iniciais</h3>
+
+                    <div class="field-grid">
+                        <div>
+                            <label>Idade</label>
+                            <input asp-for="Age" type="number" min="0" max="120" />
+                        </div>
+
+                        <div>
+                            <label>Febre</label>
+                            <select asp-for="Fever">
+                                <option value="">Selecione</option>
+                                <option value="Não">Não</option>
+                                <option value="Baixa">Baixa</option>
+                                <option value="Alta">Alta</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label>Dor (0–10)</label>
+                            <input asp-for="Pain" type="number" min="0" max="10" />
+                        </div>
+
+                        <div>
+                            <label>Pressão</label>
+                            <select asp-for="BloodPressure">
+                                <option value="">Selecione</option>
+                                <option value="Baixa">Baixa</option>
+                                <option value="Normal">Normal</option>
+                                <option value="Alta">Alta</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label>Gênero</label>
+                            <select asp-for="Gender">
+                                <option value="">Selecione</option>
+                                <option value="Masculino">Masculino</option>
+                                <option value="Feminino">Feminino</option>
+                                <option value="Outros">Outros</option>
+                                <option value="PrefiroNaoInformar">Prefiro não informar</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label>Doenças crônicas</label>
+                            <select asp-for="ChronicDisease">
+                                <option value="">Selecione</option>
+                                <option value="Nenhuma">Nenhuma</option>
+                                <option value="Diabetes">Diabetes</option>
+                                <option value="Hipertensao">Hipertensão</option>
+                                <option value="Asma">Asma</option>
+                                <option value="DoencaCardiaca">Doença cardíaca</option>
+                                <option value="Outra">Outra</option>
+                            </select>
+                        </div>
+
+                        <div class="field-full">
+                            <label>Usa medicamento contínuo?</label>
+                            <select asp-for="ContinuousMedication">
+                                <option value="">Selecione</option>
+                                <option value="Sim">Sim</option>
+                                <option value="Nao">Não</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-block">
+                    <h3>Localização aproximada</h3>
+
+                    <div id="map" style="height: 260px; border-radius: 18px; margin-bottom: 14px;"></div>
+
+                    <input asp-for="SelectedAddress" type="hidden" id="SelectedAddress" />
+                    <input asp-for="Latitude" type="hidden" id="Latitude" />
+                    <input asp-for="Longitude" type="hidden" id="Longitude" />
+
+                    <div class="alert-soft" id="addressBox">
+                        Clique em uma rua no mapa para selecionar o endereço.
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="form-block" style="margin-top: 22px;">
+                <h3>Sintomas</h3>
+
+                <div class="symptoms-grid">
+                    <div class="symptom-item">
+                        <input asp-for="BurningUrination" type="checkbox" id="BurningUrination" />
+                        <label class="symptom-label" for="BurningUrination">
+                            <span class="symptom-check"></span> Ardor ao urinar
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Wheezing" type="checkbox" id="Wheezing" />
+                        <label class="symptom-label" for="Wheezing">
+                            <span class="symptom-check"></span> Chiado no peito
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Confusion" type="checkbox" id="Confusion" />
+                        <label class="symptom-label" for="Confusion">
+                            <span class="symptom-check"></span> Confusão mental
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="RunnyNose" type="checkbox" id="RunnyNose" />
+                        <label class="symptom-label" for="RunnyNose">
+                            <span class="symptom-check"></span> Coriza
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Fainting" type="checkbox" id="Fainting" />
+                        <label class="symptom-label" for="Fainting">
+                            <span class="symptom-check"></span> Desmaio
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Diarrhea" type="checkbox" id="Diarrhea" />
+                        <label class="symptom-label" for="Diarrhea">
+                            <span class="symptom-check"></span> Diarreia
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="AbdominalPain" type="checkbox" id="AbdominalPain" />
+                        <label class="symptom-label" for="AbdominalPain">
+                            <span class="symptom-check"></span> Dor abdominal
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Headache" type="checkbox" id="Headache" />
+                        <label class="symptom-label" for="Headache">
+                            <span class="symptom-check"></span> Dor de cabeça
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="SoreThroat" type="checkbox" id="SoreThroat" />
+                        <label class="symptom-label" for="SoreThroat">
+                            <span class="symptom-check"></span> Dor de garganta
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="EarPain" type="checkbox" id="EarPain" />
+                        <label class="symptom-label" for="EarPain">
+                            <span class="symptom-check"></span> Dor de ouvido
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="ChestPain" type="checkbox" id="ChestPain" />
+                        <label class="symptom-label" for="ChestPain">
+                            <span class="symptom-check"></span> Dor no peito
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="JointPain" type="checkbox" id="JointPain" />
+                        <label class="symptom-label" for="JointPain">
+                            <span class="symptom-check"></span> Dor nas articulações
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="BackPain" type="checkbox" id="BackPain" />
+                        <label class="symptom-label" for="BackPain">
+                            <span class="symptom-check"></span> Dor nas costas
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="FacialPain" type="checkbox" id="FacialPain" />
+                        <label class="symptom-label" for="FacialPain">
+                            <span class="symptom-check"></span> Dor/pressão na face
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Sneezing" type="checkbox" id="Sneezing" />
+                        <label class="symptom-label" for="Sneezing">
+                            <span class="symptom-check"></span> Espirros
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="ShortnessOfBreath" type="checkbox" id="ShortnessOfBreath" />
+                        <label class="symptom-label" for="ShortnessOfBreath">
+                            <span class="symptom-check"></span> Falta de ar
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="WeaknessOneSide" type="checkbox" id="WeaknessOneSide" />
+                        <label class="symptom-label" for="WeaknessOneSide">
+                            <span class="symptom-check"></span> Fraqueza em um lado do corpo
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="SwellingFaceLips" type="checkbox" id="SwellingFaceLips" />
+                        <label class="symptom-label" for="SwellingFaceLips">
+                            <span class="symptom-check"></span> Inchaço em face/lábios
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="SkinRash" type="checkbox" id="SkinRash" />
+                        <label class="symptom-label" for="SkinRash">
+                            <span class="symptom-check"></span> Manchas na pele
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Nausea" type="checkbox" id="Nausea" />
+                        <label class="symptom-label" for="Nausea">
+                            <span class="symptom-check"></span> Náusea
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="StuffyNose" type="checkbox" id="StuffyNose" />
+                        <label class="symptom-label" for="StuffyNose">
+                            <span class="symptom-check"></span> Nariz entupido
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Hoarseness" type="checkbox" id="Hoarseness" />
+                        <label class="symptom-label" for="Hoarseness">
+                            <span class="symptom-check"></span> Rouquidão
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Dizziness" type="checkbox" id="Dizziness" />
+                        <label class="symptom-label" for="Dizziness">
+                            <span class="symptom-check"></span> Tontura
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Cough" type="checkbox" id="Cough" />
+                        <label class="symptom-label" for="Cough">
+                            <span class="symptom-check"></span> Tosse
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="FrequentUrination" type="checkbox" id="FrequentUrination" />
+                        <label class="symptom-label" for="FrequentUrination">
+                            <span class="symptom-check"></span> Urinar muitas vezes
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="BlurredVision" type="checkbox" id="BlurredVision" />
+                        <label class="symptom-label" for="BlurredVision">
+                            <span class="symptom-check"></span> Visão embaçada
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Vomiting" type="checkbox" id="Vomiting" />
+                        <label class="symptom-label" for="Vomiting">
+                            <span class="symptom-check"></span> Vômito
+                        </label>
+                    </div>
+
+                    <div class="symptom-item">
+                        <input asp-for="Itching" type="checkbox" id="Itching" />
+                        <label class="symptom-label" for="Itching">
+                            <span class="symptom-check"></span> Coceira
+                        </label>
+                    </div>
+                </div>
+
+                <div class="alert-soft">
+                    Se houver dor forte no peito, falta de ar importante, desmaio, confusão mental
+                    ou fraqueza em um lado do corpo, procure emergência imediatamente.
+                </div>
+            </div>
+
+            <div class="submit-wrap">
+                <button type="submit" class="btn-medical">Ver orientação</button>
+            </div>
+        </form>
+    </section>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+    const linsLat = -21.6736;
+    const linsLng = -49.7476;
+
+    const map = L.map('map').setView([linsLat, linsLng], 14);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap'
+    }).addTo(map);
+
+    let marker;
+
+    map.on('click', async function (e) {
+    const lat = e.latlng.lat;
+    const lng = e.latlng.lng;
+
+    if (marker) {
+    marker.setLatLng(e.latlng);
+    } else {
+    marker = L.marker(e.latlng).addTo(map);
+    }
+
+    document.getElementById("Latitude").value = lat;
+    document.getElementById("Longitude").value = lng;
+
+    const url = `https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}`;
+
+    try {
+    const response = await fetch(url);
+    const data = await response.json();
+
+    const address = data.display_name || "Endereço não encontrado";
+
+    document.getElementById("SelectedAddress").value = address;
+    document.getElementById("addressBox").innerText = address;
+    } catch {
+    document.getElementById("addressBox").innerText = "Não foi possível buscar o endereço.";
+    }
+    });
+</script>
